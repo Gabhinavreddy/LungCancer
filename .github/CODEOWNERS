@@ -1,0 +1,4 @@
+# Repository code owners — adjust as needed
+# Syntax: <pattern> <owner1> <owner2> ...
+# This assigns ownership for all files in the repository to the listed GitHub usernames.
+* @Gabhinavreddy @VKrishna04
